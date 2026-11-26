@@ -1,0 +1,7 @@
+.vscode
+__pycache__/
+*.pyc
+*.pt
+*.mp4
+outputs/
+rgb_videos/

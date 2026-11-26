@@ -1,0 +1,8 @@
+# Basic run (OCR timestamps from footage, no manual offset)
+python inference/pipeline.py --video rgb_videos/your_video.mp4 --weights models/best.pt
+
+# Save annotated output video (NVENC encoded)
+python inference/pipeline.py --video rgb_videos/your_video.mp4 --weights models/best.pt --save-video
+
+# Debug: save the OCR timestamp crop to verify TS_ROI matches your footage
+python inference/pipeline.py --video rgb_videos/your_video.mp4 --weights models/best.pt --debug-strip
