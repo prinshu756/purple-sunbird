@@ -1,0 +1,8 @@
+# Maximum FPS with OCR timestamps + NVIDIA encode/decode
+python inference/detect_gui.py --video <video.mp4> --no-gui --ocr-timestamp --write-output-video
+
+# Tune for speed: smaller decode + skip frames + smaller model input
+python inference/detect_gui.py --video <video.mp4> --no-gui --ocr-timestamp --write-output-video --skip-frames 3 --imgsz 320 --decode-width 640 --decode-height 360
+
+# With GUI to watch live OCR clock overlay
+python inference/detect_gui.py --video <video.mp4> --ocr-timestamp
