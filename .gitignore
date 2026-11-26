@@ -3,5 +3,9 @@ __pycache__/
 *.pyc
 *.pt
 *.mp4
-outputs/
-rgb_videos/
+grayscale_videos
+logs
+models
+outputs
+rgb_videos
+runs
