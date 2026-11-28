@@ -3,9 +3,13 @@ __pycache__/
 *.pyc
 *.pt
 *.mp4
+*.zip
+*.db
 grayscale_videos
 logs
 models
 outputs
 rgb_videos
 runs
+mlruns/
+.ipynb_checkpoints/
