@@ -13,3 +13,5 @@ rgb_videos
 runs
 mlruns/
 .ipynb_checkpoints/
+Bird/
+test_results/

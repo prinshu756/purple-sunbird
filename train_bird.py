@@ -14,9 +14,9 @@ def create_data_yaml(path_to_classes_txt, path_to_data_yaml):
     number_of_classes = len(classes)   
     
     data = {
-		'path' : 'D:/MachineLearning/purple_sunbird/Bird',
-		'train' : 'Images/train',
-		'val' : 'Images/val',
+		'path' : 'D:/MachineLearning/purple_sunbird/yolo_export',
+		'train' : 'images/train',
+		'val' : 'images/val',
 		'nc' : number_of_classes,
 		'names' : classes,
 	}

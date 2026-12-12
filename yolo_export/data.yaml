@@ -1,6 +1,0 @@
-path:  /kaggle/input/datasets/prinshudewangan/yolo-images2/yolo_export
-train: images/train
-val: images/train
-
-nc: 1
-names: ['BIrd']
